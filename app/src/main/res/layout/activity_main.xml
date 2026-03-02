@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/primary">
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginBottom="48dp"/>
+    
+    <TextView
+        android:id="@+id/levelText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="最高关卡: 1"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:layout_marginBottom="8dp"/>
+    
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="最高分: 0"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:layout_marginBottom="48dp"/>
+    
+    <Button
+        android:id="@+id/startBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="开始游戏"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+    
+    <Button
+        android:id="@+id/endlessBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="无尽模式"
+        android:textSize="20sp"/>
+    
+</LinearLayout>
